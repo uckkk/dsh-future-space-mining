@@ -16,3 +16,7 @@ dsh plugin add github:uckkk/dsh-future-space-mining
 ```bash
 dsh plugin add github:uckkk/dsh-future-space-mining
 ```
+
+## 使用
+
+安装后在会话中调用该插件注册的工具即可。
