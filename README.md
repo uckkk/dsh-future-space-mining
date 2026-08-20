@@ -10,3 +10,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-future-space-mining
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-future-space-mining
+```
